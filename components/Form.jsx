@@ -3,7 +3,7 @@ import React from "react";
 const Form = () => {
   return (
     <form action="" className="bg-white p-6 rounded-md shadow">
-      <h3 className="text-3xl font-semibold mb-4">
+      <h3 className="text-xl md:text-3xl font-semibold mb-4">
         Get <span className="text-orange-500">Express Quote</span>
       </h3>
       <p className="text-gray-600 mb-4">

@@ -38,7 +38,7 @@ const navLinks = [
 const Navbar = () => {
     
     return (
-        <div className="p-5 max-w-full">
+        <div className="p-5 max-w-full fixed right-0 left-0 bg-white z-50">
             <div className="flex items-center justify-between max-w-6xl container mx-auto">
                 {/* LOGO */}
                 <div className="font-bold">
@@ -46,7 +46,7 @@ const Navbar = () => {
                 </div>
 
                 {/* Menu Items */}
-                <div className="flex gap-10 items-center mr-2">
+                <div className="md:flex gap-10 items-center mr-2 hidden">
                     <nav>
                         <ul className=" flex gap-4">
                         {
